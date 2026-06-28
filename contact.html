@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Foodie's Restaurant</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.contact-container{
+    width:90%;
+    margin:60px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.contact-info{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.contact-info h2{
+    margin-bottom:20px;
+    color:#ff9800;
+}
+
+.contact-info p{
+    margin:12px 0;
+    font-size:17px;
+}
+
+.contact-form{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.contact-form h2{
+    margin-bottom:20px;
+    color:#ff9800;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin:12px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.contact-form button{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#ff9800;
+    color:white;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#e68900;
+}
+
+iframe{
+    width:90%;
+    height:350px;
+    display:block;
+    margin:40px auto;
+    border:none;
+    border-radius:12px;
+}
+
+@media(max-width:768px){
+
+.contact-container{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+Foodie's Restaurant
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="contact-container">
+
+<div class="contact-info">
+
+<h2>Contact Information</h2>
+
+<p>📍 Address: Main Road, Hyderabad, India</p>
+
+<p>📞 Phone: +91 98765 43210</p>
+
+<p>📧 Email: info@foodiesrestaurant.com</p>
+
+<p>🕒 Opening Hours</p>
+
+<p>Monday - Sunday</p>
+
+<p>10:00 AM - 11:00 PM</p>
+
+</div>
+
+<div class="contact-form">
+
+<h2>Book a Table</h2>
+
+<form id="bookingForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button type="submit">Send Reservation</button>
+
+</form>
+
+</div>
+
+</section>
+
+<iframe
+src="https://www.google.com/maps?q=Hyderabad&output=embed"
+loading="lazy">
+</iframe>
+
+<footer>
+
+<p>
+
+© 2026 Foodie's Restaurant | Designed by Anjani Kumar
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Thank you! Your reservation request has been received.");
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
